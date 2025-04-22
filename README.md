@@ -20,7 +20,7 @@ This repository contains a full pipeline for detecting, extracting, visualizing,
    - [7. Alpha-Shape Mesh Generation](#7-alpha-shape-mesh-generation)
 6. [Visualea Integration](#visualea-integration)
 7. [Directory Structure](#directory-structure)
-8. [License](#license)
+
 
 ---
 
